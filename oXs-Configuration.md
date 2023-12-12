@@ -10,4 +10,46 @@ oXSensors should be configured with these parameter via **serial terminal**
 * V2=27
 * V3=28
 
-In case LED is not blinking green, issue command **LED=I**
+Version = 2.11.0 
+
+    Function                GPIO  Change entering XXX=yyy (yyy=255 to disable)
+    Primary channels input    =  255  (PRI     = 5, 9, 21, 25)
+    Secondary channels input  =  255  (SEC     = 1, 13, 17, 29)
+    Telemetry . . . . . . . . =    1  (TLM     = 0, 1, 2, ..., 29)
+    GPS Rx  . . . . . . . . . =    5  (GPS_RX  = 0, 1, 2, ..., 29)
+    GPS Tx  . . . . . . . . . =    4  (GPS_TX  = 0, 1, 2, ..., 29)
+    Sbus OUT  . . . . . . . . =  255  (SBUS_OUT= 0, 1, 2, ..., 29)
+    RPM   . . . . . . . . . . =    6  (RPM     = 0, 1, 2, ..., 29)
+    SDA (I2C sensors) . . . . =    2  (SDA     = 2, 6, 10, 14, 18, 22, 26)
+    SCL (I2C sensors) . . . . =    3  (SCL     = 3, 7, 11, 15, 19, 23, 27)
+    PWM Channels 1, 2, 3 ,4   =  255  255  255  255 (C1 / C16= 0, 1, 2, ..., 15)
+    PWM Channels 5, 6, 7 ,8   =  255  255  255  255
+    PWM Channels 9,10,11,12   =  255  255  255  255
+    PWM Channels 13,14,15,16  =  255  255  255  255
+    Voltage 1, 2, 3, 4        =   26   27   28  255 (V1 / V4 = 26, 27, 28, 29)
+    RGB led . . . . . . . . . =   16  (RGB    = 0, 1, 2, ..., 29)
+    Logger  . . . . . . . . . =  255  (LOG    = 0, 1, 2, ..., 29)
+    ESC . . . . . . . . . . . =  255  (ESC_PIN= 0, 1, 2, ..., 29)Esc type is not defined
+
+    Protocol is Sport (Frsky)
+    CRSF baudrate   = 420000
+    Logger baudrate = 115200
+    PWM is generated at = 50 Hz
+    Voltage parameters:
+        Scales : 4.220000 , 56.213017 , 1.000000 , 1.000000 
+        Offsets: 39.000000 , 103204.140625 , 0.000000 , 0.000000 
+        One temperature sensor is connected on V3
+    RPM multiplier = 1.000000
+    Baro sensor is not detected
+    Airspeed sensor is not detected
+        No Vspeed compensation channel defined; oXs uses default settings
+
+    First analog to digital sensor is not detected
+    Second analog to digital sensor is not detectedForeseen GPS type is Ublox (configured by oXs) :GPS is not (yet) detected
+    Led color is inverted
+    Failsafe type is HOLD
+    Acc/Gyro is not detected
+    
+    Gyro is not configured
+    No sequencers are defined
+    Config parameters are OK
