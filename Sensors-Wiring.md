@@ -1,1 +1,1 @@
-..
+![](images/OpenXSensors-Wiring.png)
