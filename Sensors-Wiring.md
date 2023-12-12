@@ -1,1 +1,0 @@
-![](https://github.com/CodeWorksCZ/PCB-Stack-for-oXSensors/blob/main/images/OpenXSensors-Wiring.png)
